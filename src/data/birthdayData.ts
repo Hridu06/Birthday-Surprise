@@ -1,0 +1,315 @@
+/**
+ * Everything personal lives in this file.
+ *
+ * Search for "REPLACE" to find each placeholder. To use your own photos, copy
+ * them into src/assets/images and change the matching import path below.
+ *
+ * Text comes in pairs: `en` shows in English and `bn` in Bangla. Text that should
+ * be the same in both can be a plain string, such as brotherName: 'Rafi'.
+ */
+import blowSound from '../assets/audio/blow.mp3'
+import celebrateSound from '../assets/audio/celebrate.mp3'
+import correctSound from '../assets/audio/correct.mp3'
+import fireworkSound from '../assets/audio/firework.mp3'
+import music from '../assets/audio/music.mp3'
+import openSound from '../assets/audio/open.mp3'
+import popSound from '../assets/audio/pop.mp3'
+import tapSound from '../assets/audio/tap.mp3'
+import wrongSound from '../assets/audio/wrong.mp3'
+// To change a photo, add it to this folder and point the import at it.
+import memory01 from '../assets/images/Image - 01 (cropped).jpeg'
+import memory02 from '../assets/images/Image - 02.jpeg'
+import memory03 from '../assets/images/Image - 03.jpeg'
+import memory04 from '../assets/images/Image - 06.jpeg'
+import memory05 from '../assets/images/Image - 07.jpeg'
+import memory06 from '../assets/images/Image - 04.jpeg'
+import memory07 from '../assets/images/Image - 08.jpeg'
+import birthdayPortrait from '../assets/images/Birthday portrait (cropped).jpeg'
+import iceCreamPhoto from '../assets/images/Image - 05.jpeg'
+import studyVideoCover from '../assets/images/Video - 01 (cover).jpeg'
+import studyVideo from '../assets/video/Video - 01.mp4'
+import type { BirthdayData } from '../types'
+
+export const birthdayData: BirthdayData = {
+  // His name or nickname
+  brotherName: { en: 'Mursalin', bn: 'মুরসালিন' },
+
+  // His date of birth as YYYY-MM-DD, or null to leave it out.
+  birthDate: '2016-12-31',
+  birthDateNote: { en: 'the day you came to us', bn: 'যেদিন তুমি আমাদের কাছে এলে' },
+
+  profilePhoto: {
+    src: birthdayPortrait,
+    alt: {
+      en: 'Mursalin on the sofa with an ice cream, some of it still on his face',
+      bn: 'সোফায় বসে আইসক্রিম হাতে মুরসালিন, মুখেও একটু আইসক্রিম লেগে আছে',
+    },
+  },
+
+  // Your greeting
+  greeting: {
+    en: 'Another year taller, louder and funnier. Many happy returns of the day, and may Allah make your future bright.',
+    bn: 'আরও এক বছর বড় হলে, আরও দুষ্টু, আরও মজার। এই দিনটা বারবার ফিরে আসুক, আল্লাহ তোমার ভবিষ্যৎ অনেক উজ্জ্বল করুন।',
+  },
+
+  // Captions and descriptions. Add, remove or reorder photos freely.
+  memories: [
+    {
+      src: memory01,
+      alt: {
+        en: "Baby Mursalin sitting on his grandmother's lap",
+        bn: 'দাদির কোলে বসে আছে ছোট্ট মুরসালিন',
+      },
+      caption: { en: 'Safe on Dadi’s lap', bn: 'দাদির কোলে ছোট্ট মুরসালিন' },
+      position: '50% 0%',
+    },
+    {
+      src: memory02,
+      alt: {
+        en: 'Little Mursalin in a red T-shirt, close to the camera',
+        bn: 'লাল গেঞ্জি পরা ছোট্ট মুরসালিন',
+      },
+      caption: { en: 'That look means trouble', bn: 'এই চাহনি মানেই দুষ্টুমি' },
+      position: '50% 0%',
+    },
+    {
+      src: iceCreamPhoto,
+      alt: {
+        en: 'Mursalin holding an ice cream, with a white ice cream moustache',
+        bn: 'আইসক্রিম হাতে মুরসালিন, মুখে আইসক্রিমের সাদা গোঁফ',
+      },
+      caption: { en: 'The ice cream moustache', bn: 'আইসক্রিমের গোঁফ' },
+      position: '50% 20%',
+    },
+    {
+      src: memory03,
+      alt: {
+        en: 'Mursalin asleep on the sofa with his hand under his cheek',
+        bn: 'গালের নিচে হাত রেখে সোফায় ঘুমাচ্ছে মুরসালিন',
+      },
+      caption: { en: 'Finally, some peace and quiet', bn: 'অবশেষে বাসাটা একটু শান্ত' },
+      position: '100% 50%',
+    },
+    {
+      src: memory04,
+      alt: {
+        en: 'Mursalin crying beside the sofa',
+        bn: 'সোফার পাশে দাঁড়িয়ে কাঁদছে মুরসালিন',
+      },
+      caption: { en: 'Superpower activated!', bn: 'সুপার পাওয়ার চালু!' },
+      position: '50% 0%',
+    },
+    {
+      src: studyVideoCover,
+      video: studyVideo,
+      alt: {
+        en: 'Mursalin in tears on the sofa because it is time to study',
+        bn: 'পড়তে বসতে হবে বলে সোফায় বসে কাঁদছে মুরসালিন',
+      },
+      caption: { en: 'Study time, every time', bn: 'পড়াতে বসলেই যা হতো' },
+      position: '50% 20%',
+    },
+    {
+      src: memory05,
+      alt: {
+        en: 'Mursalin grinning with all his teeth showing',
+        bn: 'সব দাঁত বের করে হাসছে মুরসালিন',
+      },
+      caption: { en: 'The next minute, this', bn: 'এই আবার হাসি' },
+      position: '50% 60%',
+    },
+    {
+      src: memory06,
+      alt: {
+        en: 'Mursalin smiling in a bright pink polo shirt',
+        bn: 'গোলাপি পোলো শার্ট পরে হাসছে মুরসালিন',
+      },
+      caption: { en: 'Our little hero', bn: 'আমাদের ছোট্ট হিরো' },
+      position: '50% 10%',
+    },
+    {
+      src: memory07,
+      alt: {
+        en: 'Mursalin in silhouette against a hazy sun over the city',
+        bn: 'শহরের ওপর ঝাপসা সূর্য, সামনে মুরসালিনের ছায়া',
+      },
+      caption: { en: 'The whole sky is yours', bn: 'পুরো আকাশটাই তোমার' },
+      position: '50% 30%',
+    },
+  ],
+
+  quiz: {
+    // Questions, options and notes. correctIndex counts from 0.
+    questions: [
+      {
+        question: {
+          en: 'What did I call you because you asked so many questions?',
+          bn: 'এত প্রশ্ন করতে বলে আমি তোমাকে কী নামে ডাকতাম?',
+        },
+        options: {
+          en: ['Proshnochondro', 'Professor', 'Little Google', 'Mr. Why'],
+          bn: ['প্রশ্নচন্দ্র', 'প্রফেসর সাহেব', 'ছোট গুগল', 'কেন-কেন বাবু'],
+        },
+        correctIndex: 0,
+        correctNote: {
+          en: 'Yes! The one and only Proshnochondro.',
+          bn: 'হ্যাঁ! একমাত্র প্রশ্নচন্দ্র, আর কেউ না।',
+        },
+        wrongNote: {
+          en: 'It was Proshnochondro! How could you forget?',
+          bn: 'প্রশ্নচন্দ্র! নিজের নামটাই ভুলে গেলে?',
+        },
+      },
+      {
+        question: {
+          en: 'What was your famous question about trains?',
+          bn: 'ট্রেন নিয়ে তোমার বিখ্যাত প্রশ্নটা কী ছিল?',
+        },
+        options: {
+          en: ['Where does it sleep?', 'How many wheels does it have?', 'Can I drive it?', 'Why is it so long?'],
+          bn: ['ট্রেন কোথায় ঘুমায়?', 'ট্রেনের কয়টা চাকা?', 'আমি চালাতে পারি?', 'ট্রেন এত লম্বা কেন?'],
+        },
+        correctIndex: 1,
+        correctNote: {
+          en: 'Correct! And I am still counting.',
+          bn: 'ঠিক! আমি কিন্তু এখনো গুনছি।',
+        },
+        wrongNote: {
+          en: 'You asked how many wheels it has. I am still counting.',
+          bn: 'ট্রেনের কয়টা চাকা! আমি এখনো গুনছি।',
+        },
+      },
+      {
+        question: {
+          en: 'You used to ask why birds fly. Now you tell me!',
+          bn: 'পাখি কেন আকাশে ওড়ে, তুমি জানতে চাইতে। এবার তুমিই বলো!',
+        },
+        options: {
+          en: ['No bus fare up there', 'To catch kites', 'They have wings', 'To skip school'],
+          bn: ['বাস ভাড়া লাগে না বলে', 'ঘুড়ি ধরতে', 'ডানা আছে বলে', 'স্কুল ফাঁকি দিতে'],
+        },
+        correctIndex: 2,
+        correctNote: {
+          en: 'Right! Proshnochondro now has answers too.',
+          bn: 'ঠিক! প্রশ্নচন্দ্র এখন উত্তরও দিতে পারে।',
+        },
+        wrongNote: {
+          en: 'Because they have wings! But I like your answer too.',
+          bn: 'ডানা আছে বলে! তবে তোমার উত্তরটাও মন্দ না।',
+        },
+      },
+      {
+        question: {
+          en: 'What was your superpower when you wanted something?',
+          bn: 'কিছু আদায় করতে তোমার সুপার পাওয়ার কী ছিল?',
+        },
+        options: {
+          en: ['Flying', 'Turning invisible', 'Asking politely', 'Crying very loudly'],
+          bn: ['উড়ে যাওয়া', 'অদৃশ্য হওয়া', 'ভদ্রভাবে চাওয়া', 'জোরে জোরে কান্না'],
+        },
+        correctIndex: 3,
+        correctNote: {
+          en: 'Correct! Loud crying, with extra screaming.',
+          bn: 'ঠিক! জোরে কান্না, সঙ্গে ফ্রি চিৎকার।',
+        },
+        wrongNote: {
+          en: 'It was crying! Very loudly, with extra screaming.',
+          bn: 'কান্না! জোরে জোরে, সঙ্গে ফ্রি চিৎকার।',
+        },
+      },
+      {
+        question: { en: 'How proud of you am I?', bn: 'তোমাকে নিয়ে আমি কতটা গর্বিত?' },
+        options: {
+          en: ['A little', 'Quite a bit', 'A lot', 'More than I ever say'],
+          bn: ['একটু', 'বেশ খানিকটা', 'অনেক', 'যতটা বলি তার চেয়ে বেশি'],
+        },
+        correctIndex: 3,
+        correctNote: {
+          en: 'Exactly. I should say it more often.',
+          bn: 'একদম ঠিক। কথাটা আমার আরও বেশি বলা উচিত।',
+        },
+        wrongNote: {
+          en: 'More than I ever say. So I am saying it here.',
+          bn: 'যতটা বলি, তার চেয়ে অনেক বেশি। তাই এখানে বলে দিলাম।',
+        },
+      },
+    ],
+    // Listed from best to worst. The last one should have minScore 0.
+    verdicts: [
+      { minScore: 5, title: { en: 'A perfect score!', bn: 'একদম ফুল মার্কস!' }, message: {
+          en: 'You know us better than anyone alive.',
+          bn: 'আমাদের তোমার চেয়ে ভালো কেউ চেনে না।',
+        } },
+      { minScore: 3, title: { en: 'Certified brother', bn: 'খাঁটি ভাই' }, message: {
+          en: 'You have clearly been paying attention.',
+          bn: 'বোঝাই যাচ্ছে, তুমি সব খেয়াল করেছ।',
+        } },
+      { minScore: 0, title: { en: 'Still my favourite', bn: 'তবুও তুমিই আমার প্রিয়' }, message: {
+          en: 'We obviously need to spend more time together.',
+          bn: 'আমাদের একসঙ্গে আরও সময় কাটানো দরকার।',
+        } },
+    ],
+  },
+
+  // REPLACE: write this one yourself. It is the part he will remember.
+  letter: {
+    salutation: { en: 'My dear little brother,', bn: 'আমার আদরের ছোট ভাই,' },
+    paragraphs: {
+      en: [
+        'You are ten years old now. Ten! In my head you are still the little boy with ice cream all over his face.',
+        'I looked at your old photos while I was making this. In one you are crying, in the next you are laughing. I love every single one of them.',
+        'I may not say it often, so I am writing it here: I am proud of you. You do not have to come first in anything for that. You only have to be you.',
+        'You are reading Nazera now, and soon you will begin Hifz. That is a big and beautiful thing to do, and I believe in you. There is no hurry, it comes little by little. I pray that Allah makes it easy for you.',
+        'Play a lot and laugh a lot. And never stop asking questions, my Proshnochondro. If something ever feels too hard, come to me. I am always on your team.',
+      ],
+      bn: [
+        'তোমার বয়স এখন দশ বছর। দশ! আমার চোখে তুমি এখনো সেই ছোট্ট ছেলেটা, যার সারা মুখে আইসক্রিম লেগে আছে।',
+        'এটা বানানোর সময় তোমার পুরোনো ছবিগুলো দেখছিলাম। একটাতে তুমি কাঁদছ, পরেরটাতেই হাসছ। সবগুলো ছবিই আমার খুব প্রিয়।',
+        'কথাটা হয়তো সবসময় বলা হয় না, তাই এখানে লিখে রাখছি: তোমাকে নিয়ে আমি গর্বিত। তার জন্য তোমাকে কোনো কিছুতে ফার্স্ট হতে হবে না। তুমি যেমন আছ, তেমনই থাকো।',
+        'তুমি এখন নাজেরা পড়ছ, সামনে হিফজ শুরু করবে। এটা অনেক বড় আর সুন্দর একটা কাজ, আমার বিশ্বাস তুমি পারবে। তাড়াহুড়ো নেই, একটু একটু করেই হবে। দোয়া করি, আল্লাহ তোমার জন্য সহজ করে দিন।',
+        'অনেক খেলো, অনেক হাসো। আর প্রশ্ন করা কখনো থামিও না, আমার প্রশ্নচন্দ্র। কখনো কিছু খুব কঠিন মনে হলে আমার কাছে চলে এসো। আমি সবসময় তোমার দলে।',
+      ],
+    },
+    signOff: { en: 'With all my love,', bn: 'অনেক ভালোবাসা নিয়ে,' },
+    signature: { en: 'Your big brother', bn: 'তোমার বড় ভাই' },
+  },
+
+  /*
+   * REPLACE: the real gift. `media` is optional and can be one of:
+   *   media: { type: 'image', src: giftPhoto, alt: { en: 'Your new bike', bn: 'তোমার নতুন সাইকেল' } }
+   *   media: { type: 'video', src: giftVideo, label: 'A message from the family' }
+   * Import the file at the top of this file, the same way as the photos.
+   */
+  gift: {
+    title: { en: 'One day, anything you want', bn: 'একটা দিন, যা খুশি তাই' },
+    message: {
+      en: 'This is good for one whole day with me. You choose the place, the food and the plan. I am not allowed to say no.',
+      bn: 'পুরো একটা দিন আমার সঙ্গে। কোথায় যাব, কী খাব, কী করব, সব তুমি ঠিক করবে। আমার না বলার কোনো সুযোগ নেই।',
+    },
+  },
+
+  finale: {
+    quote: {
+      en: 'No matter how old you grow, you’ll always be my little brother.',
+      bn: 'তুমি যত বড়ই হও না কেন, সবসময় আমার ছোট ভাই-ই থাকবে।',
+    },
+    wish: { en: 'Happy Birthday, Brother!', bn: 'শুভ জন্মদিন, ভাই!' },
+  },
+
+  // To change a sound, replace the file in src/assets/audio and keep its name.
+  audio: {
+    music,
+    musicVolume: 0.35,
+    soundVolume: 0.6,
+    sounds: {
+      open: openSound,
+      tap: tapSound,
+      pop: popSound,
+      blow: blowSound,
+      correct: correctSound,
+      wrong: wrongSound,
+      celebrate: celebrateSound,
+      firework: fireworkSound,
+    },
+  },
+}
