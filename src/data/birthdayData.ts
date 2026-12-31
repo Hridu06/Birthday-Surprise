@@ -26,6 +26,7 @@ import memory06 from '../assets/images/Image - 04.jpeg'
 import memory07 from '../assets/images/Image - 08.jpeg'
 import birthdayPortrait from '../assets/images/Birthday portrait (cropped).jpeg'
 import iceCreamPhoto from '../assets/images/Image - 05.jpeg'
+import redWatch from '../assets/images/Red watch.svg'
 import studyVideoCover from '../assets/images/Video - 01 (cover).jpeg'
 import studyVideo from '../assets/video/Video - 01.mp4'
 import type { BirthdayData } from '../types'
@@ -277,16 +278,22 @@ export const birthdayData: BirthdayData = {
   },
 
   /*
-   * REPLACE: the real gift. `media` is optional and can be one of:
+   * The real gift: a red watch. The picture is a drawing; to show the real one,
+   * add its photo to src/assets/images and point `redWatch` at it. `media` is optional and can be one of:
    *   media: { type: 'image', src: giftPhoto, alt: { en: 'Your new bike', bn: 'তোমার নতুন সাইকেল' } }
    *   media: { type: 'video', src: giftVideo, label: 'A message from the family' }
    * Import the file at the top of this file, the same way as the photos.
    */
   gift: {
-    title: { en: 'One day, anything you want', bn: 'একটা দিন, যা খুশি তাই' },
+    title: { en: 'A red watch, just for you!', bn: 'তোমার জন্য একটা লাল ঘড়ি!' },
     message: {
-      en: 'This is good for one whole day with me. You choose the place, the food and the plan. I am not allowed to say no.',
-      bn: 'পুরো একটা দিন আমার সঙ্গে। কোথায় যাব, কী খাব, কী করব, সব তুমি ঠিক করবে। আমার না বলার কোনো সুযোগ নেই।',
+      en: 'You are ten now, so you need a watch of your own. From today, “I didn’t notice the time” no longer works as an excuse!',
+      bn: 'দশ বছর হয়ে গেল, এখন তো নিজের একটা ঘড়ি লাগেই। আজ থেকে কিন্তু “সময় খেয়াল করিনি” বললে আর চলবে না!',
+    },
+    media: {
+      type: 'image',
+      src: redWatch,
+      alt: { en: 'A red digital watch', bn: 'লাল রঙের একটা ডিজিটাল ঘড়ি' },
     },
   },
 
