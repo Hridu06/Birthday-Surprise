@@ -253,24 +253,26 @@ export const birthdayData: BirthdayData = {
 
   // REPLACE: write this one yourself. It is the part he will remember.
   letter: {
-    salutation: { en: 'My dear little brother,', bn: 'আমার আদরের ছোট ভাই,' },
+    salutation: { en: 'To the honourable Proshnochondro,', bn: 'মাননীয় প্রশ্নচন্দ্র সাহেব,' },
     paragraphs: {
       en: [
-        'You are ten years old now. Ten! In my head you are still the little boy with ice cream all over his face.',
-        'I looked at your old photos while I was making this. In one you are crying, in the next you are laughing. I love every single one of them.',
-        'I may not say it often, so I am writing it here: I am proud of you. You do not have to come first in anything for that. You only have to be you.',
-        'You are reading Nazera now, and soon you will begin Hifz. That is a big and beautiful thing to do, and I believe in you. There is no hurry, it comes little by little. I pray that Allah makes it easy for you.',
-        'Play a lot and laugh a lot. And never stop asking questions, my Proshnochondro. If something ever feels too hard, come to me. I am always on your team.',
+        'Congratulations, you are ten! Your age now has two digits. Your ice cream moustache, however, has not changed at all.',
+        'I looked at your old photos while making this. In one you are crying, in the next you are showing all your teeth. Even the weather does not change that fast! And the way you cried at study time, I nearly cried too.',
+        'When you were little, you used to ask how many wheels a train has. I am still counting them! Every time I get close, the train leaves. Please do not ask anything new until I finish.',
+        'Now one serious line, so no laughing: I pray that your future is very bright. You are reading Nazera, and soon you will begin Hifz. Take it little by little. May Allah make it easy for you.',
+        'One more thing: there have been a few too many lies lately, so let us cut down! One lie needs ten more to hide it, and who has the energy? The real hero is the one brave enough to tell the truth.',
+        'Okay, serious part over. Play a lot, laugh a lot, and keep the questions coming. If anything feels too hard, come straight to me. I am always on your team.',
       ],
       bn: [
-        'তোমার বয়স এখন দশ বছর। দশ! আমার চোখে তুমি এখনো সেই ছোট্ট ছেলেটা, যার সারা মুখে আইসক্রিম লেগে আছে।',
-        'এটা বানানোর সময় তোমার পুরোনো ছবিগুলো দেখছিলাম। একটাতে তুমি কাঁদছ, পরেরটাতেই হাসছ। সবগুলো ছবিই আমার খুব প্রিয়।',
-        'কথাটা হয়তো সবসময় বলা হয় না, তাই এখানে লিখে রাখছি: তোমাকে নিয়ে আমি গর্বিত। তার জন্য তোমাকে কোনো কিছুতে ফার্স্ট হতে হবে না। তুমি যেমন আছ, তেমনই থাকো।',
-        'তুমি এখন নাজেরা পড়ছ, সামনে হিফজ শুরু করবে। এটা অনেক বড় আর সুন্দর একটা কাজ, আমার বিশ্বাস তুমি পারবে। তাড়াহুড়ো নেই, একটু একটু করেই হবে। দোয়া করি, আল্লাহ তোমার জন্য সহজ করে দিন।',
-        'অনেক খেলো, অনেক হাসো। আর প্রশ্ন করা কখনো থামিও না, আমার প্রশ্নচন্দ্র। কখনো কিছু খুব কঠিন মনে হলে আমার কাছে চলে এসো। আমি সবসময় তোমার দলে।',
+        'অভিনন্দন, তোমার বয়স এখন দশ! বয়স এক অঙ্ক থেকে দুই অঙ্কে উঠে গেল, কিন্তু আইসক্রিমের গোঁফটা সেই আগের মতোই আছে।',
+        'এটা বানাতে গিয়ে তোমার পুরোনো ছবি দেখছিলাম। একটাতে কাঁদছো, পরেরটাতেই সব দাঁত বের করে হাসছো। আবহাওয়াও এত তাড়াতাড়ি বদলায় না! আর পড়তে বসলে যে কান্নাটা দিতে, শুনে আমারও কান্না পেত।',
+        'ছোটবেলায় তুমি জানতে চাইতে, ট্রেনের কয়টা চাকা? সেই চাকা আমি এখনো গুনছি! গোনা শেষ হওয়ার আগেই প্রতিবার ট্রেন ছেড়ে দেয়। শেষ না হওয়া পর্যন্ত নতুন প্রশ্ন করা নিষেধ।',
+        'এবার একটা সিরিয়াস কথা, হাসবে না কিন্তু: দোয়া করি, তোমার ভবিষ্যৎ অনেক উজ্জ্বল হোক। তুমি নাজেরা পড়ছো, সামনে হিফজ শুরু করবে। একটু একটু করেই হবে। আল্লাহ তোমার জন্য সহজ করে দিন।',
+        'আরেকটা কথা, ইদানীং মিথ্যা একটু বেশি হয়ে যাচ্ছে, এটা কমাতে হবে! একটা মিথ্যা ঢাকতে আরও দশটা লাগে, এত কষ্টের দরকার কী? সত্যি বলার সাহস যার আছে, সে-ই আসল হিরো।',
+        'ব্যস, সিরিয়াস কথা শেষ। অনেক খেলো, অনেক হাসো, আর প্রশ্ন চালিয়ে যাও। কিছু কঠিন মনে হলে সোজা আমার কাছে চলে এসো, আমি সবসময় তোমার দলে।',
       ],
     },
-    signOff: { en: 'With all my love,', bn: 'অনেক ভালোবাসা নিয়ে,' },
+    signOff: { en: 'With love,', bn: 'ভালোবাসা নিয়ে,' },
     signature: { en: 'Your big brother', bn: 'তোমার বড় ভাই' },
   },
 
@@ -290,8 +292,8 @@ export const birthdayData: BirthdayData = {
 
   finale: {
     quote: {
-      en: 'No matter how old you grow, you’ll always be my little brother.',
-      bn: 'তুমি যত বড়ই হও না কেন, সবসময় আমার ছোট ভাই-ই থাকবে।',
+      en: 'Dream big. The whole sky is yours.',
+      bn: 'বড় বড় স্বপ্ন দেখো। পুরো আকাশটাই তোমার।',
     },
     wish: { en: 'Happy Birthday, Brother!', bn: 'শুভ জন্মদিন, ভাই!' },
   },

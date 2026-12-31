@@ -92,7 +92,7 @@ function LetterPaper() {
         role="region"
         aria-label={text.letter.label}
         tabIndex={0}
-        className="relative max-h-[calc(100dvh-15.5rem)] min-h-48 w-full max-w-2xl -rotate-[0.6deg] overflow-y-auto rounded-sm bg-snow px-[clamp(1.5rem,6vw,4rem)] py-[clamp(1.5rem,5vw,3rem)] text-[#1e2a4a] shadow-[0_30px_90px_#050816b3]"
+        className="relative max-h-[calc(100dvh-15.5rem)] min-h-48 w-full max-w-2xl -rotate-[0.6deg] overflow-y-auto rounded-sm bg-snow [scrollbar-width:none] [&::-webkit-scrollbar]:hidden px-[clamp(1.5rem,6vw,4rem)] py-[clamp(1.5rem,5vw,3rem)] text-[#1e2a4a] shadow-[0_30px_90px_#050816b3]"
       >
         <p className="sr-only">{fullText}</p>
         <p aria-hidden className="font-hand text-[clamp(1.5rem,4vw,1.9rem)] leading-[1.35] whitespace-pre-line">
